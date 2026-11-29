@@ -38,6 +38,9 @@ The goal is to **sharpen problem-solving skills, write clean code, and build con
 | 17  | Binary Tree Level Order Traversal | ✅ Completed |
 | 18  | Longest Common Subsequence | ✅ Completed |
 | 19  | Reorder List | ⏳ In Progress |
+| 20  | Merge Sorted Array | ✅ Completed |
+| 21  | Remove Element | ✅ Completed |
+
 
 ## 🤝 Contribution
 
