@@ -25,6 +25,7 @@ class Solution:
             -109 <= nums[i] <= 109
             The input is generated such that a majority element will exist in the array.
         """
+        # Option 1
         count = {}
         res, maxCount = 0, 0
 
@@ -33,4 +34,14 @@ class Solution:
             res = n if count[n]>maxCount else res
             maxCount = max(count[n], maxCount)
     
+        return res
+
+        # Option 2: Boyre-Moore Voting
+        res, count = 0, 0
+
+        for n in nums:
+            if count == 0:
+                res = n
+            count += (1 if n==res else -1)
+        
         return res
