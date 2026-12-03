@@ -42,6 +42,7 @@ The goal is to **sharpen problem-solving skills, write clean code, and build con
 | 21  | Remove Element | ✅ Completed |
 | 22  | Remove Duplicates from Sorted Array | ✅ Completed |
 | 23  | Remove Duplicates from Sorted Array II | ✅ Completed |
+| 24  | Majority Element | ✅ Completed |
 
 
 
